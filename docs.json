@@ -22,39 +22,6 @@
             ]
           },
           {
-            "group": "Solutions",
-            "pages": [
-              "solutions/overview",
-              "solutions/for-enterprises",
-              "solutions/sdk-quickstart",
-              "solutions/compliance-attestation",
-              "solutions/wallet-recovery",
-              "solutions/carbon-credits",
-              "solutions/pricing",
-              "solutions/request-a-demo",
-              "solutions/for-investors",
-              "solutions/partner-program",
-              "solutions/target-buyers",
-              "solutions/press-kit",
-              "solutions/atlassian-workato"
-            ]
-          },
-          {
-            "group": "Company",
-            "pages": [
-              "company/for-investors",
-              "company/partner-program",
-              "company/target-buyers",
-              "company/press-kit"
-            ]
-          },
-          {
-            "group": "Integrations",
-            "pages": [
-              "integrations/atlassian-workato"
-            ]
-          },
-          {
             "group": "Core Concepts",
             "pages": [
               "concepts/overview",
@@ -83,8 +50,7 @@
               "dss/trust-score",
               "dss/multi-device-recovery",
               "dss/energy-efficiency",
-              "dss/claims",
-              "dss/proof-of-work"
+              "dss/claims"
             ]
           },
           {
@@ -122,26 +88,14 @@
   "navbar": {
     "links": [
       {
-        "href": "/solutions/pricing",
-        "label": "Pricing"
-      },
-      {
-        "href": "/company/for-investors",
-        "label": "Investors"
-      },
-      {
-        "href": "/solutions/request-a-demo",
-        "label": "Request a Demo"
-      },
-      {
-        "href": "mailto:sales@neoxz.engineering",
-        "label": "Contact Sales"
+        "href": "mailto:support@neoxz.com",
+        "label": "Support"
       }
     ],
     "primary": {
       "type": "button",
       "label": "Get Started",
-      "href": "/solutions/sdk-quickstart"
+      "href": "/quickstart"
     }
   },
   "footer": {
